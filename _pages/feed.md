@@ -139,20 +139,6 @@ layout: single
 
         <li class="feed-item">
           <div class="feed-head">
-            <span class="feed-tag">Research</span>
-            <time class="feed-time" datetime="2024-06-01">Jun 1, 2024</time>
-          </div>
-          <p class="feed-title">13th Annual COE Graduate Poster Competition</p>
-          <p class="feed-note"><em>“A Machine Learning Approach to Predict 3D Printability of Biopolymer-Based Ink.”</em></p>
-          <div class="feed-details">
-            <div class="feed-body">
-              <img class="feed-img lightboxable" src="/images/13th%20COE%20Poster_Shakib_CBBE_Dr.%20Azad-1.png" alt="Poster">
-            </div>
-          </div>
-        </li>
-
-        <li class="feed-item">
-          <div class="feed-head">
             <span class="feed-tag">Review</span>
             <time class="feed-time" datetime="2024-04-03">Apr 3, 2024</time>
           </div>
